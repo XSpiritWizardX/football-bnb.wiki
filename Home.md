@@ -58,11 +58,15 @@ The biggest feature I think is the User Feature.
 
 ### Bonus Features
 
-!! bookings feature ---> ability to reserve a booking
-!! google maps
-!! user inbox messaging --> ability to send, receive, delete encrypted messages
+ bookings feature --> ability to reserve a booking
 
-if I think of anything later if I have time I might add some more features that would fit good for this web app.
+ search bar --> to search for a spot by name or location
+
+ google maps 
+
+ user inbox messaging --> ability to send, receive, delete encrypted messages
+
+ If I think of anything later and I have time, I might add some more features that would fit good for this web app.
   
 
 
