@@ -14,16 +14,15 @@ This wiki is intended to show my progress and notify everyone when new features 
 
 ### something I am proud of
 
-My progress has been slow but steady. my most recent milestone has been the spot cards. When the home page loads, it shows the images, name and description of each spot in football-bnb . 
+My progress has been slow but steady. my most recent milestone has been the spot show. It displays the spot by spot id. clicking a spot card will take you to it.  
 
 ### when to expect an update
 
-It is safe to say I will update on Monday night / Tuesday morning ("02/10/2025" || "02/11/2025").
+It is safe to say I will update when the spots feature is 100% completed.
 
 ### what am i working on
 
- I will be working on the stylings of the entire web app so far. 
-After that I will work on a page for each spot based on spot id.
+ I will be working on the spot form, spot show and the stylings.
  
 
 
